@@ -1,4 +1,4 @@
-## The Shebang (#!)
+# The Shebang (#!)
 
 - The hash exclamation mark ( #! ) character sequence is referred to as the Shebang. Following it is the path to the interpreter (or program) that should be used to run (or interpret) the rest of the lines in the text file.
 - The shebang must be on the very first line of the file.
@@ -86,7 +86,7 @@
     output:
     file1.txt file2.txt file3.txt
 
-## Exercise:
+# Exercise:
 
     1. A good place to start is to create a simple script which will accept some command line arguments and echo out some details about them (eg, how many are there, what is the secone one etc).
 
